@@ -57,7 +57,7 @@
         fill="#ffffff" letter-spacing="0.5">UDAY HAPALIYA</text>
 
   <text x="260" y="111" font-family="Arial, sans-serif" font-size="20" font-weight="700">
-    <tspan fill="#60a5fa">Backend Developer</tspan>
+    <tspan fill="#60a5fa">Software Developer</tspan>
     <tspan fill="#4b5568"> &#8226; </tspan>
     <tspan fill="#c084fc">Competitive Programmer</tspan>
   </text>
